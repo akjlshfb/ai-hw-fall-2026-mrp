@@ -1,3 +1,8 @@
 .venv/
 .DS_Store
 discussion/
+__pycache__/
+# big intermediate tensors (re-made by code/01_extract.py and 02_vectors_layer_sweep.py)
+results/cache/
+# raw console logs (the numbers are in results/summary.md)
+results/logs/
